@@ -1,109 +1,52 @@
-# AI Business Readiness Assessment
+## Application Demonstration
 
-**Responsible AI | Business Operations | Digital Transformation**
+The following screenshots demonstrate the application workflow using a fictional nonprofit organization.
 
-Developed by T. Harper, M.A.  
-Project Status — Functional Prototype | In Development
+### 1. Application Welcome Screen
+
+The introductory interface presents the assessment purpose, estimated completion time and intended audience.
+
+![Application Welcome Screen](01-welcome.png)
+
+### 2. Five Foundational Readiness Pillars
+
+The assessment framework introduces the five organizational dimensions evaluated throughout the diagnostic.
+
+![Five Readiness Pillars](02-pillars.png)
+
+### 3. Interactive Assessment
+
+A guided questionnaire allows users to evaluate organizational capabilities while tracking their progress.
+
+![Interactive Questionnaire](03-questionnaire.png)
+
+### 4. Executive Results Dashboard
+
+The results dashboard presents the overall readiness score, maturity classification, response confidence and critical governance findings.
+
+![Executive Results Dashboard](04-dashboard.png)
+
+### 5. Readiness Scoring Breakdown
+
+Individual pillar scores help organizational leaders identify strengths and areas requiring improvement.
+
+![Readiness Scoring Breakdown](05-scoring.png)
+
+### 6. Executive Summary and Recommendations
+
+The application translates assessment findings into prioritized recommendations aligned with organizational goals.
+
+![Executive Recommendations](06-recommendations.png)
+
+## Sample Executive Report
+
+The following portfolio sample illustrates how assessment findings can be communicated to organizational decision-makers.
+
+[View Sample Executive Report (PDF)](AI-Readiness-Portfolio-Sample.pdf)
+
+*This illustrative report is a portfolio adaptation of the demonstration results and contains fictional organizational data.*
 
 ---
-
-## Project Overview
-
-I designed and developed an interactive AI readiness assessment to help business owners, executives and nonprofit leaders evaluate their organizational preparedness for artificial intelligence adoption.
-
-The application combines structured business analysis, rule-based scoring and AI-assisted interpretation to identify operational gaps, potential risks and practical improvement opportunities.
-
-## The Business Challenge
-
-Organizations are increasingly interested in artificial intelligence but may lack a structured approach to determining whether their existing processes, data, workforce and governance practices can support responsible implementation.
-
-Premature adoption can introduce operational inefficiencies, privacy concerns, security risks and unnecessary financial investment.
-
-## My Solution
-
-I developed a guided assessment that translates organizational responses into an executive-level readiness report.
-
-The application evaluates five foundational business areas and identifies priorities for improvement before organizations expand their use of AI.
-
-## My Role
-
-- Business requirements development
-- Assessment framework design
-- Scoring methodology and decision logic
-- AI-assisted application development
-- User experience design
-- Risk identification and governance considerations
-- Functional testing and validation
-- Technical documentation and version control
-
-## Assessment Framework
-
-| Readiness Pillar | Assessment Focus |
-|---|---|
-| Leadership and AI Strategy | Executive sponsorship and strategic alignment |
-| Data Management and Readiness | Data quality, accessibility and consistency |
-| Technology Infrastructure | Digital capabilities and workflow automation |
-| Employee Skills and Organizational Culture | Workforce preparedness and change management |
-| Governance, Privacy and Security | Responsible AI practices and data protection |
-
-The assessment contains 15 scored questions across five equally weighted pillars when sufficient definitive responses are available.
-
-Critical governance safeguards are evaluated independently to prevent significant risks from being overlooked.
-
-## Key Features
-
-- Interactive seven-step assessment
-- Real-time progress tracking
-- Overall and individual readiness scores
-- Organizational maturity classification
-- Governance and privacy risk indicators
-- Response confidence measurement
-- AI-assisted executive summaries
-- Prioritized business recommendations
-- Score-based fallback reporting
-- Sensitive information screening
-
-## Demonstration Case Study
-
-A fictional nonprofit organization was used to demonstrate the assessment workflow and reporting capabilities.
-
-### Organizational Profile
-
-| Category | Details |
-|---|---|
-| Industry | Nonprofit / Social Impact |
-| Organization Size | 11–50 employees |
-| Respondent Role | Operations / IT Lead |
-| Primary Business Goal | Workflow Automation |
-
-### Assessment Results
-
-| Readiness Pillar | Score | Classification |
-|---|---:|---|
-| Leadership and AI Strategy | 91.7 | Leading |
-| Data Management and Readiness | 50.0 | Developing |
-| Technology Infrastructure | 41.7 | Emerging |
-| Employee Skills and Organizational Culture | 50.0 | Developing |
-| Governance, Privacy and Security | 50.0 | Developing |
-| **Overall Readiness** | **56.7** | **Developing** |
-
-### Key Findings
-
-Despite strong executive support for AI adoption, the assessment identified technology infrastructure limitations and a critical data privacy concern.
-
-The governance safeguard mechanism independently flagged the privacy concern for further attention.
-
-### Priority Recommendations
-
-1. Establish foundational data privacy and AI usage safeguards.
-2. Standardize business workflows before expanding automation.
-3. Improve data organization and accessibility.
-
-### Business Value
-
-This demonstration illustrates how structured assessments can help organizational leaders identify implementation risks, prioritize resources and make more informed technology investment decisions.
-
-All demonstration data is fictional. The results do not represent a real client engagement or independently verified business outcomes.
 
 ## Technology Stack
 
